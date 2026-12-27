@@ -1,0 +1,7 @@
+https://google.com
+https://httpstat.us/404
+https://httpstat.us/403
+https://this-domain-does-not-exist-12345.com
+not-a-valid-url
+https://google.com
+https://httpstat.us/200?sleep=15000
